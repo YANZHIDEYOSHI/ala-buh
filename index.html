@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pramuka - Alifah Khoirul Husnaini</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        header {
+            background: linear-gradient(135deg, #4a90e2 0%, #50c9c3 100%);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        section {
+            background: white;
+            margin: 40px 0;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            color: #4a90e2;
+            font-size: 2.2em;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 3px solid #50c9c3;
+            padding-bottom: 10px;
+        }
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            object-fit: cover;
+        }
+        .achievement {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .event-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .event-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .event-card:hover {
+            transform: translateY(-5px);
+        }
+        .event-img {
+            width: 100%;
+            height: 200px;
+            border-radius: 8px;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+        .event-card h3 {
+            color: #4a90e2;
+            margin-bottom: 10px;
+        }
+        .event-card p {
+            color: #666;
+            font-size: 0.95em;
+        }
+        .skills {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .skill-item {
+            background: #50c9c3;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #4a90e2;
+            color: white;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            .event-grid { grid-template-columns: 1fr; }
+            .skills { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alifah Khoirul Husnaini</h1>
+        <p>Pramuka Garuda - Pembina Teladan</p>
+    </header>
+
+    <div class="container">
+        <section id="profil">
+            <h2><i class="fas fa-user"></i> Profil Saya</h2>
+            <img src="https://via.placeholder.com/200x200/4a90e2/ffffff?text=Alifah" alt="Foto Profil Alifah" class="profile-img">
+            <p>Halo, saya Alifah Khoirul Husnaini, seorang pecinta alam dan kegiatan kepanduan. Sejak kecil, saya telah terlibat dalam Gerakan Pramuka, dan kini saya bangga menjadi Pramuka Garuda. Pengalaman saya di Pramuka telah membentuk karakter saya menjadi lebih disiplin, tangguh, dan peduli terhadap sesama. Saya percaya Pramuka bukan hanya kegiatan ekstrakurikuler, tapi gaya hidup yang menanamkan nilai-nilai Pancasila dan kebhinekaan.</p>
+            <div class="achievement">
+                <i class="fas fa-star"></i> Pramuka Garuda - Tingkat Tertinggi Pramuka Indonesia
+            </div>
+        </section>
+
+        <section id="penjelasan">
+            <h2><i class="fas fa-info-circle"></i> Tentang Pramuka</h2>
+            <p>Gerakan Pramuka adalah organisasi kepanduan di Indonesia yang didirikan pada 14 Agustus 1961 oleh Bapak Soekarno. Pramuka bertujuan membentuk generasi muda yang beriman, bertakwa, berakhlak mulia, dan memiliki jiwa Pancasila. Saya telah menempuh perjalanan panjang dalam Pramuka, mulai dari tingkat Siaga hingga mencapai Garuda, yang melambangkan kematangan dan prestasi tertinggi. Pengalaman ini mengajarkan saya tentang kepemimpinan, kerja sama tim, dan tanggung jawab terhadap lingkungan.</p>
+            <div class="skills">
+                <span class="skill-item"><i class="fas fa-campfire"></i> Kemping & Hiking</span>
+                <span class="skill-item"><i class="fas fa-tools"></i> Pionering & Tali-temali</span>
+                <span class="skill-item"><i class="fas fa-leaf"></i> Konservasi Alam</span>
+                <span class="skill-item"><i class="fas fa-users"></i> Kepemimpinan</span>
+            </div>
+        </section>
+
+        <section id="event">
+            <h2><i class="fas fa-trophy"></i> Event yang Pernah Diikuti</h2>
+            <p>Saya telah berpartisipasi dalam berbagai event nasional dan regional Pramuka, yang memperkaya pengalaman dan prestasi saya. Berikut beberapa di antaranya:</p>
+            <div class="event-grid">
+                <div class="event-card">
+                    <img src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=PCP+Event" alt="Foto PCP" class="event-img">
+                    <h3>PCP (Pesta Cinta Pendidikan)</h3>
+                    <p>Event nasional yang mengajarkan pendidikan karakter melalui kegiatan Pramuka. Saya memimpin tim dalam lomba pionering dan memenangkan juara 2 tingkat provinsi pada 2023.</p>
+                </div>
+                <div class="event-card">
+                    <img src="https://via.placeholder.com/300x200/50c9c3/ffffff?text=PRAMGAR" alt="Foto PRAMGAR" class="event-img">
+                    <h3>PRAMGAR (Pramuka Garuda)</h3>
+                    <p>Lomba Pramuka Garuda Berprestasi 2025 di Jawa Tengah. Saya lolos seleksi kabupaten dan berkompetisi di tingkat provinsi, mencapai peringkat 5 nasional.</p>
+                </div>
+                <div class="event-card">
+                    <img src="https://via.placeholder.com/300x200/f093fb/ffffff?text=Hari+Pramuka" alt="Foto Hari Pramuka" class="event-img">
+                    <h3>Hari Pramuka Nasional</h3>
+                    <p>Peringatan Hari Pramuka 2024 dengan kegiatan Pramuka Berbagi dan Pramuka Menanam. Saya terlibat dalam program Bumbung Kemanusiaan, mendistribusikan bantuan ke 100 anak yatim.</p>
+                </div>
+                <div class="event-card">
+                    <img src="https://via.placeholder.com/300x200/f5576c/ffffff?text=LT+V" alt="Foto LT V" class="event-img">
+                    <h3>Lomba Tingkat V (LT V)</h3>
+                    <p>Lomba Penggalang Rama V tingkat nasional 2023. Tim saya juara 1 regional dan lolos ke nasional, di mana kami bersaing dalam cabang orientasi peta dan kompas.</p>
+                </div>
+                <div class="event-card">
+                    <img src="https://via.placeholder.com/300x200/4a90e2/ffffff?text=Kemah+Garuda" alt="Foto Kemah Garuda" class="event-img">
+                    <h3>Kemah Garuda Nasional</h3>
+                    <p>Kemah pengkaderan Garuda 2022 di Jakarta. Saya menjadi fasilitator untuk 50 peserta, mengajar keterampilan survival dan kepemimpinan.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Alifah Khoirul Husnaini | Dengan Cinta untuk Pramuka Indonesia</p>
+        <p><i class="fas fa-heart" style="color: #ff69b4;"></i> Terima kasih telah mengunjungi portofolio saya!</p>
+    </footer>
+
+    <script>
+        // Animasi sederhana untuk cards
+        document.querySelectorAll('.event-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-10px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
